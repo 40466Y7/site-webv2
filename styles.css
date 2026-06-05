@@ -1,0 +1,95 @@
+[data-theme="black-mamba"] {
+    color-scheme: dark;
+    --color-base-100: oklch(17.09% 0.09069 263.476);
+    --color-base-200: oklch(28.558% 0.12817 261.954);
+    --color-base-300: oklch(32.878% 0.17024 263.27);
+    --color-base-content: oklch(100% 0.00011 271.152);
+    --color-primary: oklch(100% 0.00011 271.152);
+    --color-primary-content: oklch(25% 0.15 264);
+    --color-secondary: oklch(98% 0.35 330);
+    --color-secondary-content: oklch(25% 0.15 264);
+    --color-accent: oklch(98% 0.35 180);
+    --color-accent-content: oklch(25% 0.15 264);
+    --color-neutral: oklch(30% 0.15 264);
+    --color-neutral-content: oklch(100% 0.00011 271.152);
+    --color-info: oklch(90% 0.25 240);
+    --color-info-content: oklch(25% 0.15 264);
+    --color-success: oklch(90% 0.25 145);
+    --color-success-content: oklch(25% 0.15 264);
+    --color-warning: oklch(95% 0.22 60);
+    --color-warning-content: oklch(25% 0.15 264);
+    --color-error: oklch(85% 0.3 25);
+    --color-error-content: oklch(25% 0.15 264);
+    --radius-box: 0;
+    --radius-field: 0;
+    --radius-selector: 0;
+    --border: 1px;
+    --depth: 2;
+    --noise: 0;
+}
+
+.tager {
+    font-size: 0.8rem;
+    color: #aaa;
+    letter-spacing: 0.05em;
+}
+
+.store-btn {
+    display: flex;
+    align-items: center;
+    background: black;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: background 0.2s;
+}
+
+.store-btn:hover {
+    background: #222;
+}
+
+
+.store-btn:hover {
+    background: #1a2545;
+}
+
+.store-btn svg {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+}
+
+.store-btn div {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.store-btn small {
+    font-size: 0.7rem;
+    opacity: 0.8;
+}
+
+.store-btn strong {
+    font-size: 1rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+@media (max-width: 600px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .imagegauche {
+        width: 100%;
+    }
+}
